@@ -45,3 +45,10 @@ if __name__ == "__main__":
     resp = llama_agent(q, "hausa")
     print(f"BossoVoice: {resp}")
     print(f"History length: {len(history)} - Agent remembers Lake levels")
+# In agent.py
+def plant_doctor(plant_name, symptom):
+    # Your local knowledge base in Hausa/Kanuri
+    # No internet needed
+    advice = LOCAL_DB[plant_name][symptom] 
+    # e.g. "Millet + Yellow leaves = need nitrogen / manure"
+    speak_in_kanuri(advice) # offline TTS
