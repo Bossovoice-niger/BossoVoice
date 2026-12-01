@@ -38,3 +38,6 @@ def ask_bosso(question: str, lang="hausa"):
 if __name__ == "__main__":
     print(ask_bosso("Yaushe ruwan sama zai yi?"))
     print(ask_bosso("When rain?", lang="kanuri"))
+
+# Use phone camera, compress to 224x224, save locally
+photo = capture_photo()
